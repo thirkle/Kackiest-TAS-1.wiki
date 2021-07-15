@@ -16,6 +16,8 @@
 
 **Trinbug**
 
+**-6 end bug**
+
 **BugCP**
 
 **Bugfin**
@@ -27,6 +29,8 @@
 ## Misc
 
 **Start trick**
+
+**Heftrick**
 
 **Drag**
 
