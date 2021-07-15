@@ -1,3 +1,5 @@
+## Braking
+
 **Grass slide**
 
 **Uber**
@@ -8,7 +10,7 @@
 
 **Spiderman**
 
-**Start trick**
+## Blocks
 
 **Tombug**
 
@@ -20,8 +22,14 @@
 
 **Sidefin**
 
+**Topfin**
+
+## Misc
+
+**Start trick**
+
 **Drag**
 
-**Turtle freewheel skip**
+**Iggybug*
 
-**Topfin**
+**Turtle freewheel skip**
