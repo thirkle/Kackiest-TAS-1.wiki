@@ -30,6 +30,6 @@
 
 **Drag**
 
-**Iggybug*
+**Iggybug**
 
 **Turtle freewheel skip**
